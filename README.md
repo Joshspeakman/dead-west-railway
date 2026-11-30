@@ -27,8 +27,6 @@ A co-op survival game for one to six players on Windows, macOS and Linux. Drive 
 
 Every version is on the [releases page](https://github.com/Joshspeakman/dead-west-railway/releases).
 
-No download? The same game runs in a desktop browser at **[dead-west-railway.example.org](https://dead-west-railway.example.org)**.
-
 ## Install
 
 The game isn't signed with a paid publisher certificate yet, so Windows and macOS ask you to confirm the first time you open it. That's expected.
